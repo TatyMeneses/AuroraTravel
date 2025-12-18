@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,36 +8,95 @@
     <link rel="stylesheet" href="css/styles.css">
 
 </head>
+
 <body>
-    
-<header>
-<h1> Registro de viajero </h1>
-<p>dddd</p>
-<!--Página con el formulario de alta de nuevo viajero-->
 
- <nav>
-        <ul>
-            <a href="index.html"><strong>Comienza aquí</strong></a>
-            <a href="index.html#destinos"><strong>Destinos</strong></a>
-            <a href="planifica.html"><strong>Planifica tu viaje</strong></a>
-            <a href="registro.html"><strong>Registro de viajero</strong></a>
-        </ul>
+    <header>
+        <h1> Registro de viajero </h1>
+        <p>dddd</p>
+        <!--Página con el formulario de alta de nuevo viajero-->
 
-    </nav>
-   
-</header>
+        <nav>
+            <ul>
+                <a href="index.html"><strong>Comienza aquí</strong></a>
+                <a href="index.html#destinos"><strong>Destinos</strong></a>
+                <a href="planifica.html"><strong>Planifica tu viaje</strong></a>
+                <a href="registro.html"><strong>Registro de viajero</strong></a>
+            </ul>
 
-<main>
-<section>
-<h2>
+        </nav>
+
+    </header>
+
+    <main>
+        <section>
+            <h2>Formulario de alta</h2>
+                <p>Completa el siguiente formulario para darte de alta como viajero en Aurora Travel.</p>
+
+                <h2>Datos del viajero</h2>
+
+                <!--Nombre de usuario-->
+                <form action="url" method="POST">
+                    <fieldset>
+                        <legend><strong>Datos de acceso</strong></legend>
+
+                        <!--Nombre de usuario-->
+                        <label for="name">Nombre de usuario:</label><br>
+                        <input class="campoValidado" type="text" id="name" name="name" required minlength="4" maxlength="16"
+                            pattern="[A-Za-z0-9\-_]+" title="El nombre sólo puede contener letras, números, guión y guión bajo.">
+                        <br>
+
+                        <!--Contraseña-->
+                        <label for="password">Contraseña de acceso:</label><br>
+                        <input class="campoValidado" type="password" id="password" name="password" required minlength="6" maxlength="40"
+                            pattern="(?=.*[A-Za-z])(?=.*[\d])(?=.*[^A-Za-z0-9])[^\s]{6,}"
+                            title="Mínimo 6 caracteres. Tiene que tener al menos una letra, un número y un símbolo.">
+                    </fieldset>
+
+                    <fieldset>
+                        <legend><strong>Datos del viaje</strong></legend>
+                        <!--Datos del viaje-->
+                        <label>Viajes aproximados al año: <br>
+                            <input type="number" id="numtravels" name="numtravels" min="1" max="3"
+                                title="Sólo puede insertarse un número.">
+                        </label><br>
+
+                
+        
+
+                        <label> Tipo de viajero predominante: <br>
+                            <input type="radio" name="tipoviajero" value="mochilero" required> Mochilero/a
+                        </label><br>
+
+                        <label>
+                            <input type="radio" name="tipoviajero" value="mochilero"> Viajes en familia
+                        </label><br>
+
+                        <label>
+                            <input type="radio" name="tipoviajero" value="mochilero"> Viajes de negocios
+                        </label><br>
+
+                        <label>
+                            <input type="radio" name="tipoviajero" value="mochilero"> Otro
+                        </label>
+
+                    </fieldset>
+
+                    <fieldset>
+                        <legend><strong>Boletín</strong></legend>
+                         <input type="checkbox" id="ofertas" name="ofertas" required>
+                         <label for="ofertas">Deseo recibir ofertas y boletines de viaje por correo electrónico</label>
+                        
+                    </fieldset><br>
+
+        <!--Botón de envío-->
+        <input class="botonRestablecerForm" type="reset" value="Restablecer">
+        <input class="botonEnviarForm" type="submit" value="Enviar registro">
+
+        </section>
 
 
-</h2>
-
-</section>
-
-
-</main>
+    </main><br><br>
 
     <footer>
         <address>
@@ -53,4 +113,5 @@
 
 
 </body>
+
 </html>
