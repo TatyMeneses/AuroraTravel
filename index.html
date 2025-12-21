@@ -2,57 +2,100 @@
 <html lang="es">
 
 <head>
+    <!-- Iniciales del alumno: TM, año de nacimiento: 1991 -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=for, initial-scale=1.0">
     <title>Aurora Travel</title>
     <link rel="stylesheet" href="css/styles.css">
-
 </head>
 
 <body>
     <header>
-        <h1> Index Aurora Travel </h1>
-        <!-- Iniciales del alumno: TM, año de nacimiento: 1991 -->
-        <!--Sección de bienvenida, destinos detacados y un bloque multimedia-->
+        <!-- Logo -->
+        <section>
+            <img class="logo" src="imgs/logo.png" alt="logo">
+        </section>
 
+        <!--Botones navegación-->
         <nav>
             <ul>
-                <a href="index.html"><strong>Comienza aquí</strong></a>
-                <a href="index.html#destinos"><strong>Destinos</strong></a>
-                <a href="planifica.html"><strong>Planifica tu viaje</strong></a>
-                <a href="registro.html"><strong>Registro de viajero</strong></a>
+                <li><a href="index.html">Comienza aquí</a></li>
+                <li><a href="index.html#destinos">Destinos</a></li>
+                <li><a href="planifica.html">Planifica tu viaje</a></li>
+                <li><a href="registro.html">Registro de viajero</a></li>
             </ul>
         </nav>
     </header>
 
-
-
     <main>
-        <section>
-            <h2> Bienvenido a Aurora Travel</h2>
+        <!--Párrafo de bienvenida-->
+        <section class="bienvenido">
+            <h1> Bienvenido a Aurora Travel</h1>
 
             <p>Aurora Travel es tu puerta a un mundo de aventuras. Aquí encontrarás guías diseñadas para inspirarte
                 a viajar con total libertad. ¿Alguna vez has soñado con preparar la mochila y lanzarte al destino
-                más económico solo por el placer de descubrir? <br>
-            </p>
+                más económico solo por el placer de descubrir?
+            </p><br>
+
             <p> En nuestra página podrás explorar destinos increíbles, comparar opciones de transporte y unirte a
                 nuestra comunidad registrándote como viajero. ¡Empieza hoy tu próxima gran aventura!
             </p>
-
         </section>
 
+        <!--Destinos destacados con imágenes-->
+        <section>
+            <h2 id="destinos">Destinos destacados</h2>
 
+            <figure class="card">
+                <img src="imgs/Japon.jpg" alt="japon">
+                <figcaption>JAPÓN</figcaption>
+            </figure>
+
+            <figure class="card">
+                <img src="imgs/Sudafrica.jpg" alt="sudafrica">
+                <figcaption>SUDAFRICA</figcaption>
+            </figure>
+
+            <figure class="card">
+                <img src="imgs/Londres.jpg" alt="londres">
+                <figcaption>LONDRES</figcaption>
+            </figure>
+
+            <figure class="card">
+                <img src="imgs/Chile.jpg" alt="chile">
+                <figcaption>CHILE</figcaption>
+            </figure>
+
+            <figure class="card">
+                <img src="imgs/Noruega.jpg" alt="noruega">
+                <figcaption>NORUEGA</figcaption>
+            </figure>
+
+            <figure class="card">
+                <img src="imgs/Ecuador.jpg" alt="ecuador">
+                <figcaption>ECUADOR</figcaption>
+            </figure>
+        </section>
+
+        <!--Vídeo inspiración-->
+        <section>
+            <h2>Inspírate con un vídeo</h2>
+            <figure class="cajaVideo">
+                <video class="archivoVideo" src="video/Hailuo_auroras.mp4" alt="video" controls></video>
+                <p>¿Soñando con ver auroras boreales en Tramso? Descubre cómo organizar tu viaje en <a href="index.html#destinos">Destinos-Noruega</a>.</p>
+            </figure>
+
+        </section>
     </main>
-
+   
+    <!--Pie de página con datos-->
     <footer>
         <address>
-            Actividad realizada por <b>Tatiana Meneses Álvarez</b><br>
-            Asignatura Lenguajes de Marcas <br>
+            Actividad realizada por <b>Tatiana Meneses Álvarez</b>, para la asignatura Lenguajes de Marcas <br>
             Curso 2025/26
         </address>
-
-
     </footer>
+
 </body>
 
 </html>

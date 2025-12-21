@@ -10,38 +10,42 @@
 
 <body>
     <header>
-        <h1> Planifica tu viaje </h1>
-        <p>dddd</p>
-        <!--Tabla comparativa de destinos y un programa orientativo del viaje-->
+        <!-- Logo -->
+        <section>
+            <img class="logo" src="imgs/logo.png" alt="logo">
+        </section>
 
+        <!--Botones navegación-->
         <nav>
             <ul>
-                <a href="index.html"><strong>Comienza aquí</strong></a>
-                <a href="index.html#destinos"><strong>Destinos</strong></a>
-                <a href="planifica.html"><strong>Planifica tu viaje</strong></a>
-                <a href="registro.html"><strong>Registro de viajero</strong></a>
+                <li><a href="index.html">Comienza aquí</a></li>
+                <li><a href="index.html#destinos">Destinos</a></li>
+                <li><a href="planifica.html">Planifica tu viaje</a></li>
+                <li><a href="registro.html">Registro de viajero</a></li>
             </ul>
-
         </nav>
-
     </header>
 
 
     <main>
-
+        <!--Introducción: Título + info-->
         <section>
-            <h2> Planifica tu viaje</h2>
+            <h1> Planifica tu viaje</h1>
 
             <p>Esta tabla te ayuda a tener una idea rápida de la duración recomendada y el presupuesto aproximado para
                 viajar a tres destinos diferentes.
-
             </p>
 
         </section>
 
-        <section>
-            <h2>Duración y presupuesto por destino</h2>
+        <!--El h2 iba a meterlo en el siguiente section, pero se me metía dentro del recuadro blanco, así que lo dejé fuera para que quedase como en la imágen-->
+        <h2 class="duracionPresupuestoTitle">Duración y presupuesto por destino</h2>
+        
+        <!--Tabla comparativa de destinos-->
+        <section class="duracionPresupuesto">
             <table>
+                <caption><b>Resumen para planificar tu viaje</b></caption>
+                <!--Fila de encabezado-->
                 <tr>
                     <th rowspan="2">Destino</th>
                     <th rowspan="2">Duración recomendada</th>
@@ -50,13 +54,12 @@
                 </tr>
 
                 <tr>
-
                     <th>Bajo</th>
                     <th>Medio</th>
                     <th>Alto</th>
-
                 </tr>
 
+                <!--Resto de filas-->
                 <tr>
                     <td>París</td>
                     <td>3 - 4 días</td>
@@ -92,19 +95,18 @@
         </section>
 
 
-
-        <section>
+        <!--Programa orientativo del viaje -->
+        <section class="programaOrientativo">
             <h2>Programa orientativo del viaje</h2>
             <p>A continuación se muestra un ejemplo de planificación para dos de los destinos de la tabla: una escapada
                 urbana a <strong>París</strong> y un viaje de naturaleza a <strong>Reikiavik</strong>. Los horarios y
                 actividades son solo orientativos.
             </p>
-        </section>
 
-        <section>
-            <h3>París · 3 días</h3>
+            <!--Planificación París -->
+            <article class="cajaParis">
+                <h3>París · 3 días</h3>
 
-            <article>
                 <h4>Día 1 · Llegada y primer contacto</h4>
                 <ul>
                     <li>08:00 - 12:00 · Llegada a la ciudad y traslado al alojamiento.</li>
@@ -118,7 +120,7 @@
                     <li>13:30 - 16:00 · Barrio de Le Marais y comida en un café.</li>
                     <li>17:00 - 20:00 · Montmartre, Sacré-Cœur y vistas al atardecer.</li>
                 </ul>
-                
+
                 <h4>Día 3 · Últimas visitas y regreso</h4>
                 <ul>
                     <li>09:00 - 11:00 · Desayuno tranquilo y compras de recuerdos.</li>
@@ -127,49 +129,43 @@
                 </ul>
             </article>
 
-
-        </section>
-
-        <section>
-            <h3>Reikiavik · 4 días</h3>
-
-            <article>
+            <!--Planificación Reikiavik -->
+            <article class="cajaReikiavik">
+                <h3>Reikiavik · 4 días</h3>
                 <h4>Día 1 · Llegada y ciudad</h4>
                 <ul>
-                    <li>10:00 – 13:00 · Llegada y check-in en el alojamiento.</li>
-                    <li>15:00 – 18:00 · Paseo por el puerto y el centro de Reikiavik.</li>
+                    <li>10:00 - 13:00 · Llegada y check-in en el alojamiento.</li>
+                    <li>15:00 - 18:00 · Paseo por el puerto y el centro de Reikiavik.</li>
                     <li>20:00 · Cena en restaurante local.</li>
                 </ul>
 
                 <h4>Día 2 · Ruta del Círculo Dorado</h4>
                 <ul>
-                    <li>08:00 – 18:00 · Excursión a géiseres, cascadas y zonas geotermales.</li>
+                    <li>08:00 - 18:00 · Excursión a géiseres, cascadas y zonas geotermales.</li>
                     <li>20:00 · Posible salida nocturna para intentar ver auroras boreales.</li>
                 </ul>
 
                 <h4>Día 3 · Costa Sur</h4>
                 <ul>
-                    <li>09:00 – 17:00 · Visita a playas negras y acantilados.</li>
+                    <li>09:00 - 17:00 · Visita a playas negras y acantilados.</li>
                     <li>18:00 · Relajarse en una piscina o lago termal.</li>
                 </ul>
 
                 <h4>Día 4 · Despedida</h4>
                 <ul>
-                    <li>09:00 – 11:00 · Paseo final por la ciudad y compras.</li>
+                    <li>09:00 --El 11:00 · Paseo final por la ciudad y compras.</li>
                     <li>12:00 · Traslado al aeropuerto y regreso.</li>
-
                 </ul>
             </article>
-
 
         </section>
 
     </main>
 
+    <!--Pie de página con datos-->
     <footer>
         <address>
-            Actividad realizada por <b>Tatiana Meneses Álvarez</b><br>
-            Asignatura Lenguajes de Marcas <br>
+            Actividad realizada por <b>Tatiana Meneses Álvarez</b>, para la asignatura Lenguajes de Marcas <br>
             Curso 2025/26
         </address>
 

@@ -1,47 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* body general, toda la página */
 body {
     background: #f3f5f9;
     font-family: 'Segoe UI', system-ui, sans-serif;
-    font-size: 16px;
+    font-size: 1rem;
     text-align: center;
     max-width: 960px;
 }
 
-legend {
-    text-align: left;
-    color: #09384d;
-
-}
-
-fieldset {
-
-border-radius: 8px;
-margin: 10px;
-border-color: #c4dee9;
-}
-form {
-    text-align: left;
-}
-
+/* header y logo (todas las páginas)*/
 header {
     background-color: #060D3A;
-    background-image: url("../imgs/logo.png");
     color: white;
+    max-width: 100%;
+    height: 11rem;
 }
 
-main {
-    uno o varias tarjetas background-color: #ffffff;
-    border-radius: 20px sombra suave (0 2px 6px rgba (0, 0, 0, 0.08))
+.logo {
+    width: 10rem;
+    display: block;
+    margin: 0 auto 1rem;
 }
 
+/* Tamaños títulos, he bajado el tamaño de h1 respecto al que ponía en el pdf porque no me cuadraba con la foto */
 h1 {
-    font-size: 2rem y 2.4rem
+    font-size: 1.8rem;
+    text-align: left;
+    color: #09384d;
+    padding-top: 2rem;
+    padding-bottom: 1rem;
 }
 
 h2 {
-    font-size: 1.4 rem y 1.8 rem;
+    font-size: 1.6rem;
     text-align: left;
     color: #09384d;
+    padding-top: 2rem;
+    padding-bottom: 1rem;
+}
 
+h3 {
+    font-size: 1.2rem;
+    color: #09384d;
+}
+
+h4 {
+    text-align: left;
 }
 
 p {
@@ -50,105 +62,296 @@ p {
     text-justify: inter-word;
 }
 
-table, td , th {
-    border: 0.5px solid #c4dee9;
-    border-collapse:collapse;
-    
-}
-
-
-input.botonEnviarForm {
-float:right;
-clear:left;
-color: rgb(255, 255, 255);
-background-color: #09384d;
-
-}
-
-input.botonRestablecerForm {
-float:right;
-clear:right;
-color: black;
-background-color: rgb(196, 190, 190);
-
-}
-
-.campoValidado:valid {
-border-color:rgb(142, 240, 142);
-
-}
-
-
-
-.campoValidado:invalid:not(:focus-within) {
-    border-color:rgb(232, 48, 48);
-    background-color: rgb(231, 162, 162);
-}
-
-td { 
-    
-}
-
-
-
-th {
-    background-color: #09384d;
-    color: white;
-  
-}
-
-
-
-tr:nth-child(even) {
-    background-color: #cadce4ee;
-}
-
-
-h3 {
-
-    font-size: 1.1 rem y 1.3 rem;
-    color: #09384d;
-
-}
-
-h4 {text-align: left;
-
-}
-
+/* menú de navegación (todas las páginas)*/
 nav {
-    background-color: #09384d;
+    background-color: #0b4f6c;
     color: white;
-
-
+    margin-bottom: 1rem;
 }
 
 nav a:hover {
-    background-color: #026a9a8e
+    background-color: #0f7ea8;
 }
 
 nav a:visited {
     color: white;
 }
 
-nav ul a {
-    display: inline;
-    padding: 15px;
-}
-
-footer {
-    background-color: #0b4f6c;
-    color: white;
-    max-width: 100%;
+nav ul {
+    list-style: none;
+    padding: 1rem;
     text-align: center;
 }
 
-tarjeta de contenido {
+nav ul li {
+    display: inline-block;
+    margin: 0 10px;
+    height: 0.5rem;
+}
+
+nav ul li a {
+    padding: 1rem;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* Main general todas las páginas */
+main {
+    max-width: 70%;
+    align-content: center;
+    margin: 0 auto;
+}
+
+/* Párrafo bienvenida página index */
+.bienvenido {
+    padding: 1rem;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 8px rgb(177, 167, 167);
+}
+
+/* Tarjetas página index */
+.card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+    border-radius: 15px;
+}
+
+.card {
     background-color: #ffffff;
-    borde redondeado sombra suave (0 2px 6px rgba (0, 0, 0, 0.08))
+    border-radius: 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    float: left;
+    width: 30%;
+    height: 16.2rem;
+    padding: 5px;
+    box-sizing: border-box;
+    margin: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+figcaption {
+    height: 2rem;
+    font-weight: bold;
+    padding: 1rem;
+}
+
+/* Con el sombreado*/
+figure:hover.card {
+    background-color: #deecf3;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+    width: 32%;
+}
+
+figure img {
+    width: 13rem;
+}
+
+/* Sección Vídeo página Index */
+.cajaVideo {
+    border-radius: 15px;
+    float: left;
+    width: 100%;
+    padding: 2rem;
+    box-sizing: border-box;
+    margin: 0 auto;
+    background-color: white;
+}
+
+.archivoVideo {
+    width: 70%;
+}
+
+/* Tabla comparativa página Planifica */
+.duracionPresupuestoTitle {
+    padding-bottom: 0px;
+    padding-top: 2.5rem;
+}
+
+.duracionPresupuesto {
+    display: block;
+    padding: 2rem 1rem 3rem 1rem;
+    margin: 0 auto;
+    margin-bottom: 2rem;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 8px rgb(177, 167, 167);
+}
+
+table {
+    border: 0.5px solid #d5e4eb;
+    border-collapse: collapse;
+    padding: 1rem;
+    width: 100%;
+}
+
+caption {
+    padding-bottom: 0.5rem;
+}
+
+td,
+th {
+    border: 0.5px solid #c4dee9;
+    border-collapse: collapse;
+    padding: 0.5rem;
+}
+
+th {
+    background-color: #09384d;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #cadce4ee;
+}
+
+/* Programa orientativo página Planifica */
+.programaOrientativo {
+    text-align: justify;
+    display: block;
+    margin-top: 2 rem;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 2rem;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 2px rgb(225, 224, 224);
+    align-content: center;
+}
+
+.programaOrientativo h2 {
+    text-align: center;
+    padding-top: 1rem;
+    justify-content: center;
+    padding-bottom: 1rem;
+}
+
+.programaOrientativo p {
+    text-align: center;
+    padding-left: 8rem;
+    padding-right: 8rem;
+    justify-content: center;
+}
+
+.cajaParis h4,
+.cajaReikiavik h4 {
+    padding-bottom: 1rem;
+    padding-top: 1rem;
+}
+
+.cajaParis {
+    padding: 2rem;
+    margin-bottom: 2rem;
+    width: 50%;
+    float: left;
+    clear: left;
+}
+
+.cajaReikiavik {
+    padding: 2rem;
+    margin-bottom: 2rem;
+    width: 50%;
+    float: right;
+    clear: right;
+}
+
+ul {
+    padding-left: 1.5rem;
 }
 
 section ul {
     text-align: left;
 }
 
-Enlaces y detalles destacados color principal enlaces #0b4f6c color de enlace al pasar el botón #0f7ea8
+/* Formulario de alta página Registro */
+form {
+    text-align: left;
+}
+
+fieldset {
+
+    border-radius: 8px;
+    margin: 10px;
+    border-color: #c4dee9;
+    margin-bottom: 1rem;
+    padding: 1rem;
+}
+
+legend {
+    text-align: left;
+    color: #09384d;
+}
+
+label {
+    display: block;
+}
+
+input {
+    border-radius: 6px;
+}
+
+#name {
+    width: 30%;
+    height: 1.5rem;
+}
+
+#password {
+    width: 30%;
+    height: 1.5rem;
+}
+
+#numtravels {
+    width: 30%;
+    height: 1.5rem;
+}
+
+.campoValidado:focus {
+    border-color: black;
+    background-color: rgb(196, 193, 193);
+}
+
+.campoValidado:required:valid {
+    border-color: rgb(142, 240, 142);
+    background-color: rgb(218, 235, 218);
+}
+
+.campoValidado:required:invalid:not(:focus) {
+    border-color: #d1392f;
+    background-color: #fdecea;
+}
+
+.esteNoDisplayBlock {
+    display: inline;
+}
+
+input.botonRestablecerForm {
+    float: right;
+    clear: left;
+    color: black;
+    background-color: rgb(208, 218, 233);
+    padding: 0.4rem;
+    margin-right: 0.7rem;
+    border: none;
+}
+
+input.botonEnviarForm {
+    float: right;
+    clear: left;
+    color: rgb(255, 255, 255);
+    background-color: #09384d;
+    padding: 0.4rem;
+    border: none;
+}
+
+/* Pie de página */
+footer {
+    max-width: 100%;
+    background-color: #0b4f6c;
+    color: white;
+    text-align: center;
+    clear: both;
+    margin: 2rem;
+    height: 4rem;
+}
