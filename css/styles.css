@@ -13,7 +13,7 @@ body {
     font-family: 'Segoe UI', system-ui, sans-serif;
     font-size: 1rem;
     text-align: center;
-    max-width: 960px;
+    max-width: 65%;
 }
 
 /* header y logo (todas las páginas)*/
@@ -178,13 +178,16 @@ figure img {
     background-color: white;
     border-radius: 15px;
     box-shadow: 8px rgb(177, 167, 167);
+    justify-content: center;
 }
 
 table {
     border: 0.5px solid #d5e4eb;
     border-collapse: collapse;
-    padding: 1rem;
-    width: 100%;
+    padding-left: 5rem;
+    padding-right: 5rem;
+    justify-content: center;
+    margin: 0 auto
 }
 
 caption {
